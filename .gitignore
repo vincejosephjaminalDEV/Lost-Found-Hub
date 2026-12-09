@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+server/database/*.db*
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Local Transformers.js model cache
+.cache/
+server/.cache/
