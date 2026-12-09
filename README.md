@@ -120,3 +120,4 @@ FoundIt includes optional local CLIP image similarity. Install the server depend
 ## Admin posting permissions
 
 A built-in administrator can sign in using **admin@foundit.test / admin123** and open **Posting Permissions** in the sidebar. New student registrations start with posting permission disabled. The administrator can allow or restrict community listing creation for each student. This restriction is enforced by the Express API as well as the React interface. Office Staff listings (`/items/office`) are separate and are not affected by student posting permissions. The demo student accounts are pre-approved so the sample prototype remains usable.
+"# IntroToComp_project" 
